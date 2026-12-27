@@ -12,7 +12,7 @@ A fast, lightweight Windows desktop app built with Rust to scan domains, find su
 ## Quick Start
 
 ### Option 1: Run the App (Easiest)
-👉 **[Click here to download DNS Recon (.exe)]([PAUTAN_EXE_ANDA_DI_SINI](https://github.com/hakimAhmadd/dns_recon/releases/download/v1.0.0/dns_recon_gui.exe))** *(Windows 10/11 only)*.
+👉 **[Click here to download DNS Recon (.exe)](https://github.com/hakimAhmadd/dns_recon/releases/download/v1.0.0/dns_recon_gui.exe)** *(Windows 10/11 only)*.
 
 ### Option 2: Build from Source
 Make sure you have [Rust](https://rustup.rs) installed, then run:
